@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRChat Gimmick Planner"
+  short_description: "VRChatアバターギミックの目的と完成条件を明確化"
+  default_prompt: "$vrchat-gimmick-planner を使って、VRChatアバターギミックの要件を実装前に整理してください。"

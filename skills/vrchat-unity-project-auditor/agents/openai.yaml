@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRChat Unity Project Auditor"
+  short_description: "VRChat用Unityプロジェクトを変更せず安全に構成診断"
+  default_prompt: "$vrchat-unity-project-auditor を使って、VRChat用Unityプロジェクトを読み取り専用で診断してください。"

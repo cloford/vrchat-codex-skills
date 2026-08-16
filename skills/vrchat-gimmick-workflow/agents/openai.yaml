@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRChat Gimmick Workflow"
+  short_description: "VRChatアバターギミック開発の全工程を安全に一括進行"
+  default_prompt: "$vrchat-gimmick-workflow を使って、VRChatアバターギミックの相談から検証まで進めてください。"

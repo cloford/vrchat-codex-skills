@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRChat Gimmick Builder"
+  short_description: "目的優先でVRChatアバターギミックを安全に実装"
+  default_prompt: "$vrchat-gimmick-builder を使って、既存機能を保護しながらVRChatギミックを実装してください。"

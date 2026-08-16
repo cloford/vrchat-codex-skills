@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRChat Gimmick Verifier"
+  short_description: "UnityとVRChatの完成条件を複数観点から証拠付きで検証"
+  default_prompt: "$vrchat-gimmick-verifier を使って、VRChatギミックが完成条件を満たすか検証してください。"

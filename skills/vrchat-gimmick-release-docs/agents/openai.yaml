@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRChat Gimmick Release Docs"
+  short_description: "VRChatギミックのGitHub・BOOTH向け日本語公開資料を作成"
+  default_prompt: "$vrchat-gimmick-release-docs を使って、VRChatギミックの日本語公開資料を作成してください。"

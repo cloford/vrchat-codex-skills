@@ -1,0 +1,7 @@
+# ExpressionsとAnimator
+
+Expressions Menuは1階層8項目までです。既存メニューへ追加する前に空きとサブメニュー構造を確認します。
+
+Expression Parametersは名前、型、Default、Saved、Synced、コストを確認します。初期表示とDefaultが矛盾しないようにします。
+
+AnimatorではMenuからParameter、Transition、State、AnimationClip、対象Hierarchyまでの経路を追います。Clipが存在するだけでは動作保証になりません。Bindingパス、Write Defaults方針、ON/OFF両状態、既存Layerとの競合を検査します。
